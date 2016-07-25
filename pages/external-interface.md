@@ -73,15 +73,15 @@ livemapInstance.removeEventListener(eventName <String>, callbackListener <Functi
 
 `mapReady`
 
-Evénements propagé lorsque les premiers pinpoints d'une carte ont été chargés
+Evénements propagés lorsque les premiers pinpoints d'une carte ont été chargés
 
 `mapUpdate`
 
-Evénements propagé lorsque une nouvelle pile de pinpoints d'une carte ont été chargés
+Événements propagés lorsqu'une nouvelle pile de pinpoints d'une carte ont été chargés
 
 `pinpointClick`
 
-Evénements propagé lorsque le visiteur d'une carte clique sur un pinpoint
+Evénements propagés lorsque le visiteur d'une carte clique sur un pinpoint
 
 ### Méthode ouverte d'une livemap
 
@@ -99,19 +99,19 @@ livemapInstance.aroundMe();
 livemapInstance.centerTo(latlng <Array>, zoom <Number>);
 ```
 
-**Obtenir le position du centre de la carte en cours d'affichage**
+**Obtenir la position du centre de la carte en cours d'affichage**
 
 ```javascript
 livemapInstance.getCenter();
 ```
 
-**Obtenir un objet pinpoint le plus proche d'une position**
+**Obtenir l'objet pinpoint le plus proche d'une position**
 
 ```javascript
 livemapInstance.getNearestPinpoint(center <Array>);
 ```
 
-**Affecte un zoom sur la carte en prenant le centre en cours**
+**Affecter un zoom sur la carte en prenant le centre en cours**
 
 ```javascript
 livemapInstance.setZoom(zoom <Number>);
