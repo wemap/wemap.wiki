@@ -118,7 +118,7 @@ livemapInstance.setZoom(zoom <Number>);
 ```
 
 
-** Pinpoint Format **
+**Pinpoint Format**
 ```javascript
 {
   id,
