@@ -91,7 +91,7 @@ Dispatched when user click on a pinpoint's map
 livemap.aroundMe();
 ```
 
-[page d'exemple]()
+[page d'exemple](https://github.com/wemap/welcome/blob/master/examples/external_interface/around_me.html)
 
 **Centrer la carte sur une position spécifique**
 
