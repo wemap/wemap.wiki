@@ -1,3 +1,3 @@
-# Wemap's Livemap public documentation
+# Wemap documentation publique
 
-- [How to interact with a Livemap application from my HTML page](external-interface)
+- [Comment interagir en JavaScript avec ma page HTML et une application Livemap](external-interface)
