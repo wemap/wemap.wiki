@@ -6,7 +6,7 @@ L'objet ouvert `ExternalInterface` des livemaps permet de prendre le contrôle p
 
 Pour se faire les livemaps doivent être [initialisées en JavaScript pur](#init_native_javascript) et non via une iframe ou une balise script.
 
-L'objet `ExternalInterface` permet également aux utilisateurs un accès à [certains événements notifiant des changements au sein des Livemaps](#events), comme un click sur un pinpoint ou l'ouverture d'une liste.
+L'objet `ExternalInterface` permet également aux utilisateurs un accès à [certains événements notifiant des changements au sein des Livemaps](#events), comme un clic sur un pinpoint ou l'ouverture d'une liste.
 
 ## Sommaire
 
@@ -73,15 +73,15 @@ livemap.removeEventListener(eventName <String>, callbackListener <Function>);
 
 `mapReady`
 
-Dispatched when map has finished first pinpoints loading
+Evénements propagé lorsque les premiers pinpoints d'une carte ont été chargés
 
 `mapUpdate`
 
-Dispatched when map has loading a new set of pinpoints
+Evénements propagé lorsque une nouvelle pile de pinpoints d'une carte ont été chargés
 
 `pinpointClick`
 
-Dispatched when user click on a pinpoint's map
+Evénements propagé lorsque le visiteur d'une carte clique sur un pinpoint
 
 ### Méthode ouverte d'une livemap
 
