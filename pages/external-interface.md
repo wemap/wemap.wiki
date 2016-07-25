@@ -1,6 +1,6 @@
 # External Interface
 
-> How to interact with a Livemap application from my HTML page
+> Comment interagir en JavaScript avec ma page HTML et une application Livemap
 
 L'objet ouvert `ExternalInterface` des livemaps permet de prendre le contrôle par une page client de certaines fonctionnalités des livemaps.
 
@@ -54,18 +54,18 @@ La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouve
 
 ##### addEventListener
 
-La méthode `addEventListener` permet de s'abonner à certains événements émanants (paramètre [eventName](#events)) d'une instance d'une livemap
+La méthode `addEventListener` permet de s'abonner à certains événements émanant (paramètre [eventName](#events)) d'une instance d'une livemap
 
 ```javascript
-livemap.addEventListener(eventName <String>, callbackListener <Function>);
+livemapInstance.addEventListener(eventName <String>, callbackListener <Function>);
 ```
 
 ##### removeEventListener
 
-La méthode `removeEventListener` permet de se désabonner des événements émanants d'une instance d'une livemap
+La méthode `removeEventListener` permet de se désabonner des événements émanant d'une instance d'une livemap
 
 ```javascript
-livemap.removeEventListener(eventName <String>, callbackListener <Function>);
+livemapInstance.removeEventListener(eventName <String>, callbackListener <Function>);
 ```
 
 <a name="events" />
@@ -88,7 +88,7 @@ Evénements propagé lorsque le visiteur d'une carte clique sur un pinpoint
 **Afficher les points d'intérêts (pinpoints) autour de moi**
 
 ```javascript
-livemap.aroundMe();
+livemapInstance.aroundMe();
 ```
 
 [page d'exemple](https://github.com/wemap/welcome/blob/master/examples/external_interface/around_me.html)
@@ -96,23 +96,23 @@ livemap.aroundMe();
 **Centrer la carte sur une position spécifique**
 
 ```javascript
-livemap.centerTo(latlng <Array>, zoom <Number>);
+livemapInstance.centerTo(latlng <Array>, zoom <Number>);
 ```
 
 **Obtenir le position du centre de la carte en cours d'affichage**
 
 ```javascript
-livemap.getCenter();
+livemapInstance.getCenter();
 ```
 
 **Obtenir un objet pinpoint le plus proche d'une position**
 
 ```javascript
-livemap.getNearestPinpoint(center <Array>);
+livemapInstance.getNearestPinpoint(center <Array>);
 ```
 
 **Affecte un zoom sur la carte en prenant le centre en cours**
 
 ```javascript
-livemap.setZoom(zoom <Number>);
+livemapInstance.setZoom(zoom <Number>);
 ```
