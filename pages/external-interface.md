@@ -10,12 +10,13 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
 
 ## Sommaire
 
-- Initializisation d'une livemap
+- Initialisation d'une livemap
 - Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
+- Evénements d'écoute d'une carte
 - Méthode ouverte d'une livemap
 
 <a name="init_native_javascript"></a>
-### Initializisation d'une livemap
+### Initialisation d'une livemap
 
 La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouvelle carte en JavaScript
 
