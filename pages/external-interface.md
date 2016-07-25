@@ -70,75 +70,48 @@ livemap.removeEventListener(eventName <String>, callbackListener <Function>);
 <a name="events" />
 ### Evénements
 
-Evene `mapReady`
-> Dispatched when map has finished first pinpoints loading
+`mapReady`
+
+Dispatched when map has finished first pinpoints loading
 
 `mapUpdate`
-> Dispatched when map has loading a new set of pinpoints
+
+Dispatched when map has loading a new set of pinpoints
 
 `pinpointClick`
-> Dispatched when user click on a pinpoint's map
+
+Dispatched when user click on a pinpoint's map
 
 ### Méthode ouverte d'une livemap
 
-Geolocate user on a map with a minimum of pinpoint around him
+**Afficher les points d'intérêts (pinpoints) autour de moi**
 
 ```javascript
-livemap.aroundMe()
+livemap.aroundMe();
 ```
 
-Centers on a specific location
+[page d'exemple]()
+
+**Centrer la carte sur une position spécifique**
 
 ```javascript
 livemap.centerTo(latlng <Array>, zoom <Number>);
 ```
 
-Returns the current center of the map
+**Obtenir le position du centre de la carte en cours d'affichage**
 
 ```javascript
 livemap.getCenter();
 ```
 
-Get the nearest pinpoint from a point
+**Obtenir un objet pinpoint le plus proche d'une position**
 
 ```javascript
 livemap.getNearestPinpoint(center <Array>);
 ```
 
-Zooms the map using current map's center
+**Affecte un zoom sur la carte en prenant le centre en cours**
 
 ```javascript
 livemap.setZoom(zoom <Number>);
-```
-
-```javascript
-// variables declarations
-var livemapInstance, livemapOptions;
-
-/**
- * Called when a livemap has finised to load a set of pinpoints
- */
-function _onLivemapReady() {
-  var msg = "map is ready you can now use livemap's publics methods";
-  alert(msg);
-  // only works in an HTTPS context
-  livemap.aroundMe();
-  livemapInstance.removeEventListener('mapReady', _onLivemapReady);
-}
-
-// Livemap's specifics options
-livemapOptions = {
-  // required options
-  emmid: 'xxxx',
-  token: 'xxxxxxxxxxxxx.xxxx',
-  // size in pixels or percentage
-  width: '100%',
-  height: '100%',
-  // others option keys/values pair
-  ...
-};
-
-// instanciate a new Wemap's Livemap
-livemapInstance = W.createLivemap(livemapOptions);
-livemapInstance.addEventListener('mapReady', _onLivemapReady);
 ```
