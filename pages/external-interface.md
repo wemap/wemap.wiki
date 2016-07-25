@@ -71,16 +71,25 @@ livemapInstance.removeEventListener(eventName <String>, callbackListener <Functi
 <a name="events" />
 ### Evénements
 
-`mapReady`
+**mapReady**
 
+```javascript
+livemapInstance.addEventListener('mapReady', function __callback__ (){});
+```
 Evénements propagés lorsque les premiers pinpoints d'une carte ont été chargés
 
-`mapUpdate`
+**mapUpdate**
 
+```javascript
+livemapInstance.addEventListener('mapUpdate', function __callback__ (){});
+```
 Événements propagés lorsqu'une nouvelle pile de pinpoints d'une carte ont été chargés
 
-`pinpointClick`
+**pinpointClick**
 
+```javascript
+livemapInstance.addEventListener('pinpointClick', function __callback__ (){});
+```
 Evénements propagés lorsque le visiteur d'une carte clique sur un pinpoint
 
 ### Méthode ouverte d'une livemap
