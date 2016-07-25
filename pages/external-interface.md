@@ -6,49 +6,71 @@ L'objet ouvert `ExternalInterface` des livemaps permet de prendre le contrôle p
 
 Pour se faire les livemaps doivent être [initialisées en JavaScript pur](#init_native_javascript) et non via une iframe ou une balise script.
 
-L'objet `ExternalInterface` permet également aux utilisateurs un accès à [certains événements notifiant des changements](#events) au sein des Livemaps, comme un click sur un pinpoint, l'ouverture d'une liste
+L'objet `ExternalInterface` permet également aux utilisateurs un accès à [certains événements notifiant des changements au sein des Livemaps](#events), comme un click sur un pinpoint ou l'ouverture d'une liste.
+
+## Sommaire
+
+- Initializisation d'une livemap
+- Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
+- Méthode ouverte d'une livemap
 
 <a name="init_native_javascript"></a>
-## Initializisation
+### Initializisation d'une livemap
 
 La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouvelle carte en JavaScript
 
 ```javascript
-<script type="text/javascript">
-  var livemapOptions = {
-    // required options
-    emmid: 'xxxx',
-    token: 'xxxxxxxxxxxxx.xxxx',
-    // others option keys/values pair
+<html>
+  <head>
+    <script type="text/javascript" src="//livemap.getwemap.com/js/livemap.min.js"></script>
+  </head>
+  <body>
+
     ...
-  },
-  livemapInstance = W.createLivemap(livemapOptions);
-</script>
+
+    <script type="text/javascript">
+      // <![CDATA[
+      var livemapOptions = {
+        // required options
+        emmid: 'xxxx',
+        token: 'xxxxxxxxxxxxx.xxxx',
+        container: document.querySelector('#<wemap_html_instance_id>'),
+        // others option keys/values pair
+        ...
+      },
+      livemapInstance = W.createLivemap(livemapOptions);
+      // ]]>
+    </script>
+
+    ...
+
+  </body>
+</html>
 ```
 
 <a name="external_listeners"></a>
-## Ecouter des événements provenant d'une instance d'une Livemap
+### Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
 
 ##### addEventListener
 
-Use `addEventListener` method to subscribe a subject observer to a specific [livemap's event](#events)
+La méthode `addEventListener` permet de s'abonner à certains événements émanants (paramètre [eventName](#events)) d'une instance d'une livemap
 
 ```javascript
-livemap.addEventListener(eventName <String>, callback <Function>);
+livemap.addEventListener(eventName <String>, callbackListener <Function>);
 ```
 
 ##### removeEventListener
 
-Use `removeEventListener` method to remove a subject observer to a specific [livemap's event](#events)
+La méthode `removeEventListener` permet de se désabonner des événements émanants d'une instance d'une livemap
 
 ```javascript
-livemap.removeEventListener(eventName <String>, callback <Function>);
+livemap.removeEventListener(eventName <String>, callbackListener <Function>);
 ```
 
 <a name="events" />
-##### Events
+### Evénements
 
-`mapReady`
+Evene `mapReady`
 > Dispatched when map has finished first pinpoints loading
 
 `mapUpdate`
@@ -57,7 +79,7 @@ livemap.removeEventListener(eventName <String>, callback <Function>);
 `pinpointClick`
 > Dispatched when user click on a pinpoint's map
 
-## Functionnals Methods
+### Méthode ouverte d'une livemap
 
 Geolocate user on a map with a minimum of pinpoint around him
 
@@ -88,8 +110,6 @@ Zooms the map using current map's center
 ```javascript
 livemap.setZoom(zoom <Number>);
 ```
-
-## Example
 
 ```javascript
 // variables declarations
