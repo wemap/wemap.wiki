@@ -88,7 +88,7 @@ Evénements propagés lorsque le visiteur d'une carte clique sur un pinpoint
 **Afficher les points d'intérêts (pinpoints) autour de moi**
 
 ```javascript
-livemapInstance.aroundMe();
+livemapInstance.aroundMe(); //<list of PinpointObjects>
 ```
 
 [page d'exemple](https://github.com/wemap/welcome/blob/master/examples/external_interface/around_me.html)
@@ -102,17 +102,38 @@ livemapInstance.centerTo(latlng <Array>, zoom <Number>);
 **Obtenir la position du centre de la carte en cours d'affichage**
 
 ```javascript
-livemapInstance.getCenter();
+livemapInstance.getCenter(); // {latitude: 1.451, longitude: 1.456}
 ```
 
 **Obtenir l'objet pinpoint le plus proche d'une position**
 
 ```javascript
-livemapInstance.getNearestPinpoint(center <Array>);
+livemapInstance.getNearestPinpoint(center <Array>); // <PinpointObject>
 ```
 
 **Affecter un zoom sur la carte en prenant le centre en cours**
 
 ```javascript
 livemapInstance.setZoom(zoom <Number>);
+```
+
+
+** Pinpoint Format **
+```javascript
+{
+  id,
+  name,
+  address,
+  detail,
+  latitude,
+  longitude,
+  updated,
+  created,
+  endDate,
+  startDate,
+  likeCount,
+  bookmarkCount,
+  listCount,
+  distanceFromCenter
+}
 ```
