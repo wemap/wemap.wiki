@@ -2,21 +2,22 @@
 
 > Comment interagir en JavaScript avec ma page HTML et une application Livemap
 
-L'objet ouvert `ExternalInterface` des livemaps permet de prendre le contrôle par une page client de certaines fonctionnalités des livemaps.
+L'objet ouvert `ExternalInterface` des livemaps permet de prendre le contrôle par une page client de [certaines fonctionnalités des livemaps](#publics_methods).
 
-Pour se faire les livemaps doivent être [initialisées en JavaScript pur](#init_native_javascript) et non via une iframe ou une balise script.
+Pour ce faire les livemaps doivent être [initialisées en JavaScript pur](#init_native_javascript) et non via une iframe ou une balise script.
 
 L'objet `ExternalInterface` permet également aux utilisateurs un accès à [certains événements notifiant des changements au sein des Livemaps](#events), comme un clic sur un pinpoint ou l'ouverture d'une liste.
 
 ## Sommaire
 
-1. Initialisation d'une livemap
-2. Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
-3. Evénements d'écoute d'une carte
-4. Méthode ouverte d'une livemap
+1. [Initialisation d'une livemap](init_native_javascript)
+2. [Écouter/Supprimer des événements provenant d'une instance d'une Livemap](externals_listeners)
+3. [Événements d'écoute d'une carte](events)
+4. [Méthode ouverte d'une livemap](publics_methods)
+5. [Exemple d'un Pinpoint Object](pinpoint_object)
 
 <a name="init_native_javascript"></a>
-### 1. Initialisation d'une livemap
+## 1. Initialisation d'une livemap
 
 La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouvelle carte en JavaScript
 
@@ -49,10 +50,10 @@ La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouve
 </html>
 ```
 
-<a name="external_listeners"></a>
-### 2. Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
+<a name="externals_listeners"></a>
+## 2. Écouter/Supprimer des événements provenant d'une instance d'une Livemap
 
-##### 2.1. addEventListener
+#### 2.1. addEventListener
 
 La méthode `addEventListener` permet de s'abonner à certains événements émanant (paramètre [eventName](#events)) d'une instance d'une livemap
 
@@ -60,7 +61,7 @@ La méthode `addEventListener` permet de s'abonner à certains événements éma
 livemapInstance.addEventListener(eventName <String>, callbackListener <Function>);
 ```
 
-##### 2.2. removeEventListener
+#### 2.2. removeEventListener
 
 La méthode `removeEventListener` permet de se désabonner des événements émanant d'une instance d'une livemap
 
@@ -69,14 +70,14 @@ livemapInstance.removeEventListener(eventName <String>, callbackListener <Functi
 ```
 
 <a name="events" />
-### 3. Evénements
+## 3. Événements d'écoute d'une carte
 
 **mapReady**
 
 ```javascript
 livemapInstance.addEventListener('mapReady', function __callback__ (){});
 ```
-Evénements propagés lorsque les premiers pinpoints d'une carte ont été chargés
+Événements propagés lorsque les premiers pinpoints d'une carte ont été chargés
 
 **mapUpdate**
 
@@ -90,14 +91,16 @@ livemapInstance.addEventListener('mapUpdate', function __callback__ (){});
 ```javascript
 livemapInstance.addEventListener('pinpointClick', function __callback__ (){});
 ```
-Evénements propagés lorsque le visiteur d'une carte clique sur un pinpoint
+Événements propagés lorsque le visiteur d'une carte clique sur un pinpoint
 
-### 4. Méthode ouverte d'une livemap
+<a name="publics_methods"></a>
+## 4. Méthode ouverte d'une livemap
 
 **Afficher les points d'intérêts (pinpoints) autour de moi**
 
 ```javascript
-livemapInstance.aroundMe(); //<list of PinpointObjects>
+// Retourne une liste de PinpointObject
+livemapInstance.aroundMe();
 ```
 
 [page d'exemple](https://github.com/wemap/welcome/blob/master/examples/external_interface/around_me.html)
@@ -111,13 +114,19 @@ livemapInstance.centerTo(latlng <Array>, zoom <Number>);
 **Obtenir la position du centre de la carte en cours d'affichage**
 
 ```javascript
-livemapInstance.getCenter(); // {latitude: 1.451, longitude: 1.456}
+// Retourne un objet de coordonées
+livemapInstance.getCenter();
+// Exemple:
+// var coords = livemapInstance.getCenter();
+// console.log(coords);
+// output: {latitude: 1.451, longitude: 1.456}
 ```
 
 **Obtenir l'objet pinpoint le plus proche d'une position**
 
 ```javascript
-livemapInstance.getNearestPinpoint(center <Array>); // <PinpointObject>
+// Retourne un array de PinpoinObject
+livemapInstance.getNearestPinpoint(center <Array>);
 ```
 
 **Affecter un zoom sur la carte en prenant le centre en cours**
@@ -126,23 +135,25 @@ livemapInstance.getNearestPinpoint(center <Array>); // <PinpointObject>
 livemapInstance.setZoom(zoom <Number>);
 ```
 
+<a name="pinpoint_object"></a>
+## 5. Exemple d'un Pinpoint Object
 
-**Pinpoint Format**
+**PinpointObject**
 ```javascript
-{
-  id,
-  name,
-  address,
-  detail,
-  latitude,
-  longitude,
-  updated,
-  created,
-  endDate,
-  startDate,
-  likeCount,
-  bookmarkCount,
-  listCount,
-  distanceFromCenter
-}
+var obj = {
+  id: ,
+  name: ,
+  address: ,
+  detail: ,
+  latitude: ,
+  longitude: ,
+  updated: ,
+  created: ,
+  endDate: ,
+  startDate: ,
+  likeCount: ,
+  listCount: ,
+  bookmarkCount: ,
+  distanceFromCenter: 
+};
 ```
