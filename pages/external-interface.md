@@ -10,11 +10,11 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
 
 ## Sommaire
 
-1. [Initialisation d'une livemap](init_native_javascript)
-2. [Écouter/Supprimer des événements provenant d'une instance d'une Livemap](externals_listeners)
-3. [Événements d'écoute d'une carte](events)
-4. [Méthode ouverte d'une livemap](publics_methods)
-5. [Exemple d'un Pinpoint Object](pinpoint_object)
+1. [Initialisation d'une livemap](#init_native_javascript)
+2. [Écouter/Supprimer des événements provenant d'une instance d'une Livemap](#externals_listeners)
+3. [Événements d'écoute d'une carte](#events)
+4. [Méthode ouverte d'une livemap](#publics_methods)
+5. [Exemple d'un Pinpoint Object](#pinpoint_object)
 
 <a name="init_native_javascript"></a>
 ## 1. Initialisation d'une livemap
@@ -154,6 +154,6 @@ var obj = {
   likeCount: ,
   listCount: ,
   bookmarkCount: ,
-  distanceFromCenter: 
+  distanceFromCenter:
 };
 ```
