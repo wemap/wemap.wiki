@@ -10,13 +10,13 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
 
 ## Sommaire
 
-- Initialisation d'une livemap
-- Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
-- Evénements d'écoute d'une carte
-- Méthode ouverte d'une livemap
+1. Initialisation d'une livemap
+2. Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
+3. Evénements d'écoute d'une carte
+4. Méthode ouverte d'une livemap
 
 <a name="init_native_javascript"></a>
-### Initialisation d'une livemap
+### 1. Initialisation d'une livemap
 
 La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouvelle carte en JavaScript
 
@@ -50,9 +50,9 @@ La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouve
 ```
 
 <a name="external_listeners"></a>
-### Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
+### 2. Ecouter/Supprimer des événements provenant d'une instance d'une Livemap
 
-##### addEventListener
+##### 2.1. addEventListener
 
 La méthode `addEventListener` permet de s'abonner à certains événements émanant (paramètre [eventName](#events)) d'une instance d'une livemap
 
@@ -60,7 +60,7 @@ La méthode `addEventListener` permet de s'abonner à certains événements éma
 livemapInstance.addEventListener(eventName <String>, callbackListener <Function>);
 ```
 
-##### removeEventListener
+##### 2.2. removeEventListener
 
 La méthode `removeEventListener` permet de se désabonner des événements émanant d'une instance d'une livemap
 
@@ -69,7 +69,7 @@ livemapInstance.removeEventListener(eventName <String>, callbackListener <Functi
 ```
 
 <a name="events" />
-### Evénements
+### 3. Evénements
 
 **mapReady**
 
@@ -92,7 +92,7 @@ livemapInstance.addEventListener('pinpointClick', function __callback__ (){});
 ```
 Evénements propagés lorsque le visiteur d'une carte clique sur un pinpoint
 
-### Méthode ouverte d'une livemap
+### 4. Méthode ouverte d'une livemap
 
 **Afficher les points d'intérêts (pinpoints) autour de moi**
 
