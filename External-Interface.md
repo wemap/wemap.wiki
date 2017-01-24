@@ -1,6 +1,4 @@
-# External Interface
-
-> Comment interagir en JavaScript avec ma page HTML et une application Livemap
+## Comment interagir en JavaScript avec ma page HTML et une application Livemap
 
 L'objet ouvert `ExternalInterface` des livemaps permet de prendre le contrôle par une page client de [certaines fonctionnalités des livemaps](#publics_methods).
 
@@ -8,7 +6,7 @@ Pour ce faire les livemaps doivent être [initialisées en JavaScript pur](#init
 
 L'objet `ExternalInterface` permet également aux utilisateurs un accès à [certains événements notifiant des changements au sein des Livemaps](#events), comme un clic sur un pinpoint ou l'ouverture d'une liste.
 
-## Sommaire
+### Sommaire
 
 1. [Initialisation d'une livemap](#init_native_javascript)
 2. [Écouter/Supprimer des événements provenant d'une instance d'une Livemap](#externals_listeners)
@@ -17,7 +15,7 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
 5. [Exemple d'un Pinpoint Object](#pinpoint_object)
 
 <a name="init_native_javascript"></a>
-## 1. Initialisation d'une livemap
+### 1. Initialisation d'une livemap
 
 La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouvelle carte en JavaScript
 
@@ -51,7 +49,7 @@ La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouve
 ```
 
 <a name="externals_listeners"></a>
-## 2. Écouter/Supprimer des événements provenant d'une instance d'une Livemap
+### 2. Écouter/Supprimer des événements provenant d'une instance d'une Livemap
 
 #### 2.1. addEventListener
 
@@ -70,7 +68,7 @@ livemapInstance.removeEventListener(eventName <String>, callbackListener <Functi
 ```
 
 <a name="events" />
-## 3. Événements d'écoute d'une carte
+### 3. Événements d'écoute d'une carte
 
 **mapReady**
 
@@ -94,7 +92,7 @@ livemapInstance.addEventListener('pinpointClick', function __callback__ (){});
 Événements propagés lorsque le visiteur d'une carte clique sur un pinpoint
 
 <a name="publics_methods"></a>
-## 4. Méthode ouverte d'une livemap
+### 4. Méthode ouverte d'une livemap
 
 **Afficher les points d'intérêts (pinpoints) autour de moi**
 
@@ -136,7 +134,7 @@ livemapInstance.setZoom(zoom <Number>);
 ```
 
 <a name="pinpoint_object"></a>
-## 5. Exemple d'un Pinpoint Object
+### 5. Exemple d'un Pinpoint Object
 
 **PinpointObject**
 ```javascript
