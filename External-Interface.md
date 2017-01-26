@@ -30,7 +30,7 @@ La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouve
 
     <script type="text/javascript">
       // <![CDATA[
-      var livemapHasBeenInitialized = wemap.v1.getExternalInterface(function(instance) {
+      var isLivemapInitialized = wemap.v1.getExternalInterface(function(instance) {
           // fired when map instance is ready to interact
           // store here a reference af a Livemap's ExternalInterface
           window.livemap = instance;
