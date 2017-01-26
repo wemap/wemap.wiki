@@ -15,9 +15,7 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
 5. [Exemple d'un Pinpoint Object](#pinpoint_object)
 
 <a name="init_native_javascript"></a>
-### 1. Initialisation d'une livemap
-
-La méthode `createLivemap` de l'objet global 'W' permet d'initialiser une nouvelle carte en JavaScript
+### 1. Initialisation de l'ExternalInterface d'une livemap
 
 ```javascript
 <html>
