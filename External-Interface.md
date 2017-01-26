@@ -147,11 +147,6 @@ var obj = {
   longitude: ,
   updated: ,
   created: ,
-  endDate: ,
-  startDate: ,
-  likeCount: ,
-  listCount: ,
-  bookmarkCount: ,
   distanceFromCenter:
 };
 ```
