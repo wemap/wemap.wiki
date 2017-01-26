@@ -142,7 +142,7 @@ var obj = {
   id: ,
   name: ,
   address: ,
-  detail: ,
+  description: ,
   latitude: ,
   longitude: ,
   updated: ,
