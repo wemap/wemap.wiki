@@ -117,7 +117,7 @@ window.livemap.getCenter();
 
 ```javascript
 // Retourne un array de PinpoinObject
-v.getNearestPinpoint(center <Array>);
+window.livemap.getNearestPinpoint(center <Array>);
 ```
 
 **Affecter un zoom sur la carte en prenant le centre en cours**
