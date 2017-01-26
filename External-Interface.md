@@ -72,13 +72,6 @@ livemapInstance.removeEventListener(eventName <String>, callbackListener <Functi
 <a name="events" />
 ### 3. Événements d'écoute d'une carte
 
-**mapReady**
-
-```javascript
-livemapInstance.addEventListener('mapReady', function __callback__ (){});
-```
-Événements propagés lorsque les premiers pinpoints d'une carte ont été chargés
-
 **mapUpdate**
 
 ```javascript
