@@ -120,8 +120,9 @@ window.livemap.getCenter();
 **Obtenir l'objet pinpoint le plus proche d'une position**
 
 ```javascript
-// Retourne un array de PinpoinObject
-window.livemap.getNearestPinpoint(center <Array>);
+window.livemap.findNearestPinpoint(center <Array>, function(result) {
+    // result.pinpoint contient un PinpointObject
+});
 ```
 
 **Affecter un zoom sur la carte en prenant le centre en cours**
