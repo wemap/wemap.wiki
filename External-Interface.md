@@ -37,11 +37,11 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
           // fired when map instance is ready to interact
           // store here a reference af a Livemap's ExternalInterface
           window.livemap = instance;
-          window.livemap.addEventListener('mapUpdate', function(pinpoint, collection) {
-              console.log('on livemap update', arguments);
+          window.livemap.addEventListener('mapUpdate', function(data) {
+              console.log('on livemap update', data);
           });
-          window.livemap.addEventListener('pinpointClick', function(pinpoint, collection) {
-              console.log('on livemap pinpoint click', arguments);
+          window.livemap.addEventListener('pinpointClick', function(data) {
+              console.log('on livemap pinpoint click', data);
           });
       });
     </script>
@@ -94,7 +94,6 @@ window.livemap.addEventListener('pinpointClick', function __callback__ (){});
 **Afficher les points d'intérêts (pinpoints) autour de moi**
 
 ```javascript
-// Retourne une liste de PinpointObject
 window.livemap.aroundMe();
 ```
 
@@ -103,13 +102,13 @@ window.livemap.aroundMe();
 **Centrer la carte sur une position spécifique**
 
 ```javascript
-window.livemap.centerTo(latlng <Array>, zoom <Number>);
+window.livemap.centerTo(latlng <Position>, zoom <Number>);
 ```
 
 **Obtenir la position du centre de la carte en cours d'affichage**
 
 ```javascript
-// Retourne un objet de coordonées
+// Retourne un objet Position
 window.livemap.getCenter();
 // Exemple:
 // var coords = window.livemap.getCenter();
@@ -120,12 +119,18 @@ window.livemap.getCenter();
 **Obtenir l'objet pinpoint le plus proche d'une position**
 
 ```javascript
-window.livemap.findNearestPinpoint(center <Array>, function(result) {
+window.livemap.findNearestPinpoint(center <Position>, function(result) {
     // result.pinpoint contient un PinpointObject
 });
 ```
 
-**Affecter un zoom sur la carte en prenant le centre en cours**
+**Affecter un centre sur la carte en conservant le zoom en cours**
+
+```javascript
+window.livemap.setCenter(center <Position>);
+```
+
+**Affecter un zoom sur la carte en conservant le centre en cours**
 
 ```javascript
 window.livemap.setZoom(zoom <Number>);
