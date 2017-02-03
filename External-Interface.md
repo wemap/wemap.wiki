@@ -120,7 +120,7 @@ window.livemap.getCenter();
 
 ```javascript
 window.livemap.findNearestPinpoint(center <Position>, function(result) {
-    // result.pinpoint contient un PinpointObject
+    // result.pinpoint contient un Pinpoint
 });
 ```
 
