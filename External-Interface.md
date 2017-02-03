@@ -20,15 +20,20 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
 ```javascript
 <html>
   <head>
-    <script type="text/javascript" src="//livemap.getwemap.com/js/livemap.min.js"></script>
+    ...
   </head>
   <body>
 
     ...
+    <script type="text/javascript"
+            class="wemap_livemap"
+            src="https://livemap.getwemap.com/js/livemap.min.js"
+            data-emmid="xxxxx"
+            data-token="xxxxx">
+    </script>
 
     <script type="text/javascript">
-      // <![CDATA[
-      var isLivemapInitialized = wemap.v1.getExternalInterface(function(instance) {
+      wemap.v1.getExternalInterface(function(instance) {
           // fired when map instance is ready to interact
           // store here a reference af a Livemap's ExternalInterface
           window.livemap = instance;
@@ -39,7 +44,6 @@ L'objet `ExternalInterface` permet également aux utilisateurs un accès à [cer
               console.log('on livemap pinpoint click', arguments);
           });
       });
-      // ]]>
     </script>
 
     ...
