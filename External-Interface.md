@@ -134,13 +134,16 @@ window.livemap.setZoom(zoom <Number>);
 <a name="pinpoint_object"></a>
 ### 5. Types de données
 
-**latlng*
+**Position**
+
+```javascript
 var obj = {
     latitude: 12.34,
     longitude: 56.78
 };
+```
 
-**PinpointObject**
+**Pinpoint**
 ```javascript
 var obj = {
   id: ,
