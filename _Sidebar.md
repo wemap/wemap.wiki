@@ -1,3 +1,3 @@
 ### Les cartes demo
 
-- [Thomas Pesquet](https://getwemap.com/proxima)
+- [Thomas Pesquet (ISS/ESA)](https://getwemap.com/proxima)
